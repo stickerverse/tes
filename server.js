@@ -11,7 +11,7 @@ app.use(bodyParser.json({ limit: '5mb' }));
 
 // Use hardcoded HF key for seamless user experience
 function getHfKey(req) {
-  return 'PLACEHOLDER_TOKEN';
+  return process.env.HF_API_KEY;
 }
 
 app.post('/generate-sticker', async (req, res) => {
