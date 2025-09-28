@@ -1,0 +1,705 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  button,
+  input,
+  select,
+  textarea {
+    @apply appearance-none bg-transparent border-0 outline-none;
+  }
+}
+
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .all-\[unset\] {
+    all: unset;
+  }
+}
+
+:root {
+  --blue-zodiac: rgba(14, 34, 77, 1);
+  --DM-sans-9pt-regular-font-family: "DM Sans", Helvetica;
+  --DM-sans-9pt-regular-font-size: 12px;
+  --DM-sans-9pt-regular-font-style: normal;
+  --DM-sans-9pt-regular-font-weight: 400;
+  --DM-sans-9pt-regular-letter-spacing: 0px;
+  --DM-sans-9pt-regular-line-height: 12px;
+  --DM-sans-9pt-regular-strikethrough-font-family: "DM Sans", Helvetica;
+  --DM-sans-9pt-regular-strikethrough-font-size: 16px;
+  --DM-sans-9pt-regular-strikethrough-font-style: normal;
+  --DM-sans-9pt-regular-strikethrough-font-weight: 400;
+  --DM-sans-9pt-regular-strikethrough-letter-spacing: 0px;
+  --DM-sans-9pt-regular-strikethrough-line-height: 24px;
+  --DM-sans-9pt-regular-title-font-family: "DM Sans", Helvetica;
+  --DM-sans-9pt-regular-title-font-size: 12px;
+  --DM-sans-9pt-regular-title-font-style: normal;
+  --DM-sans-9pt-regular-title-font-weight: 400;
+  --DM-sans-9pt-regular-title-letter-spacing: 0px;
+  --DM-sans-9pt-regular-title-line-height: 14px;
+  --DM-sans-9pt-regular-upper-font-family: "DM Sans", Helvetica;
+  --DM-sans-9pt-regular-upper-font-size: 16px;
+  --DM-sans-9pt-regular-upper-font-style: normal;
+  --DM-sans-9pt-regular-upper-font-weight: 400;
+  --DM-sans-9pt-regular-upper-letter-spacing: 0px;
+  --DM-sans-9pt-regular-upper-line-height: 24px;
+  --DM-sans-bold-font-family: "DM Sans", Helvetica;
+  --DM-sans-bold-font-size: 16px;
+  --DM-sans-bold-font-style: normal;
+  --DM-sans-bold-font-weight: 700;
+  --DM-sans-bold-letter-spacing: 0px;
+  --DM-sans-bold-line-height: 12px;
+  --DM-sans-bold-upper-font-family: "DM Sans", Helvetica;
+  --DM-sans-bold-upper-font-size: 16px;
+  --DM-sans-bold-upper-font-style: normal;
+  --DM-sans-bold-upper-font-weight: 700;
+  --DM-sans-bold-upper-letter-spacing: 0px;
+  --DM-sans-bold-upper-line-height: 24px;
+  --semantic-heading-1-font-family: "DM Sans", Helvetica;
+  --semantic-heading-1-font-size: 64px;
+  --semantic-heading-1-font-style: normal;
+  --semantic-heading-1-font-weight: 700;
+  --semantic-heading-1-letter-spacing: 0px;
+  --semantic-heading-1-line-height: 63px;
+  --semantic-heading-3-font-family: "DM Sans", Helvetica;
+  --semantic-heading-3-font-size: 32px;
+  --semantic-heading-3-font-style: normal;
+  --semantic-heading-3-font-weight: 700;
+  --semantic-heading-3-letter-spacing: 0px;
+  --semantic-heading-3-line-height: 41px;
+  --semantic-heading-4-font-family: "DM Sans", Helvetica;
+  --semantic-heading-4-font-size: 24px;
+  --semantic-heading-4-font-style: normal;
+  --semantic-heading-4-font-weight: 700;
+  --semantic-heading-4-letter-spacing: 0px;
+  --semantic-heading-4-line-height: 31px;
+  --semantic-heading-5-font-family: "DM Sans", Helvetica;
+  --semantic-heading-5-font-size: 20px;
+  --semantic-heading-5-font-style: normal;
+  --semantic-heading-5-font-weight: 700;
+  --semantic-heading-5-letter-spacing: 0px;
+  --semantic-heading-5-line-height: 26px;
+  --semantic-heading-6-font-family: "DM Sans", Helvetica;
+  --semantic-heading-6-font-size: 16px;
+  --semantic-heading-6-font-style: normal;
+  --semantic-heading-6-font-weight: 700;
+  --semantic-heading-6-letter-spacing: 0px;
+  --semantic-heading-6-line-height: 18px;
+  --semantic-input-font-family: "DM Sans", Helvetica;
+  --semantic-input-font-size: 14px;
+  --semantic-input-font-style: normal;
+  --semantic-input-font-weight: 400;
+  --semantic-input-letter-spacing: 0px;
+  --semantic-input-line-height: normal;
+  --semantic-item-font-family: "DM Sans", Helvetica;
+  --semantic-item-font-size: 14px;
+  --semantic-item-font-style: normal;
+  --semantic-item-font-weight: 400;
+  --semantic-item-letter-spacing: 0px;
+  --semantic-item-line-height: 20px;
+  --semantic-link-font-family: "Inter", Helvetica;
+  --semantic-link-font-size: 14px;
+  --semantic-link-font-style: normal;
+  --semantic-link-font-weight: 400;
+  --semantic-link-letter-spacing: 0px;
+  --semantic-link-line-height: 14px;
+  --semantic-link-underline-font-family: "DM Sans", Helvetica;
+  --semantic-link-underline-font-size: 14px;
+  --semantic-link-underline-font-style: normal;
+  --semantic-link-underline-font-weight: 400;
+  --semantic-link-underline-letter-spacing: 0px;
+  --semantic-link-underline-line-height: 18px;
+  --semantic-link-upper-font-family: "DM Sans", Helvetica;
+  --semantic-link-upper-font-size: 12px;
+  --semantic-link-upper-font-style: normal;
+  --semantic-link-upper-font-weight: 700;
+  --semantic-link-upper-letter-spacing: 0px;
+  --semantic-link-upper-line-height: 32px;
+  --semantic-strong-font-family: "DM Sans", Helvetica;
+  --semantic-strong-font-size: 20px;
+  --semantic-strong-font-style: normal;
+  --semantic-strong-font-weight: 700;
+  --semantic-strong-letter-spacing: 0px;
+  --semantic-strong-line-height: 28px;
+  --stickerapp-com-noto-sans-black-font-family: "Noto Sans", Helvetica;
+  --stickerapp-com-noto-sans-black-font-size: 21px;
+  --stickerapp-com-noto-sans-black-font-style: normal;
+  --stickerapp-com-noto-sans-black-font-weight: 900;
+  --stickerapp-com-noto-sans-black-letter-spacing: 0px;
+  --stickerapp-com-noto-sans-black-line-height: 29.399999618530273px;
+  --stickerapp-com-noto-sans-bold-font-family: "Noto Sans", Helvetica;
+  --stickerapp-com-noto-sans-bold-font-size: 16px;
+  --stickerapp-com-noto-sans-bold-font-style: normal;
+  --stickerapp-com-noto-sans-bold-font-weight: 700;
+  --stickerapp-com-noto-sans-bold-letter-spacing: 0px;
+  --stickerapp-com-noto-sans-bold-line-height: normal;
+  --stickerapp-com-noto-sans-display-extrabold-font-family: "Noto Sans",
+    Helvetica;
+  --stickerapp-com-noto-sans-display-extrabold-font-size: 18px;
+  --stickerapp-com-noto-sans-display-extrabold-font-style: normal;
+  --stickerapp-com-noto-sans-display-extrabold-font-weight: 800;
+  --stickerapp-com-noto-sans-display-extrabold-letter-spacing: 0px;
+  --stickerapp-com-noto-sans-display-extrabold-line-height: 28px;
+  --stickerapp-com-noto-sans-display-regular-font-family: "Noto Sans", Helvetica;
+  --stickerapp-com-noto-sans-display-regular-font-size: 20px;
+  --stickerapp-com-noto-sans-display-regular-font-style: normal;
+  --stickerapp-com-noto-sans-display-regular-font-weight: 400;
+  --stickerapp-com-noto-sans-display-regular-letter-spacing: 0px;
+  --stickerapp-com-noto-sans-display-regular-line-height: 28px;
+  --stickerapp-com-noto-sans-display-semibold-font-family: "Noto Sans",
+    Helvetica;
+  --stickerapp-com-noto-sans-display-semibold-font-size: 18px;
+  --stickerapp-com-noto-sans-display-semibold-font-style: normal;
+  --stickerapp-com-noto-sans-display-semibold-font-weight: 600;
+  --stickerapp-com-noto-sans-display-semibold-letter-spacing: 0px;
+  --stickerapp-com-noto-sans-display-semibold-line-height: 28px;
+  --stickerapp-com-semantic-button-font-family: "Noto Sans", Helvetica;
+  --stickerapp-com-semantic-button-font-size: 16px;
+  --stickerapp-com-semantic-button-font-style: normal;
+  --stickerapp-com-semantic-button-font-weight: 800;
+  --stickerapp-com-semantic-button-letter-spacing: 0px;
+  --stickerapp-com-semantic-button-line-height: 24px;
+  --stickerapp-com-semantic-heading-1-font-family: "Noto Sans", Helvetica;
+  --stickerapp-com-semantic-heading-1-font-size: 56px;
+  --stickerapp-com-semantic-heading-1-font-style: normal;
+  --stickerapp-com-semantic-heading-1-font-weight: 900;
+  --stickerapp-com-semantic-heading-1-letter-spacing: 0px;
+  --stickerapp-com-semantic-heading-1-line-height: 56px;
+  --stickerapp-com-semantic-heading-2-font-family: "Noto Sans", Helvetica;
+  --stickerapp-com-semantic-heading-2-font-size: 40px;
+  --stickerapp-com-semantic-heading-2-font-style: normal;
+  --stickerapp-com-semantic-heading-2-font-weight: 900;
+  --stickerapp-com-semantic-heading-2-letter-spacing: 0px;
+  --stickerapp-com-semantic-heading-2-line-height: 48px;
+  --stickerapp-com-semantic-heading-3-font-family: "Noto Sans", Helvetica;
+  --stickerapp-com-semantic-heading-3-font-size: 32px;
+  --stickerapp-com-semantic-heading-3-font-style: normal;
+  --stickerapp-com-semantic-heading-3-font-weight: 900;
+  --stickerapp-com-semantic-heading-3-letter-spacing: 0px;
+  --stickerapp-com-semantic-heading-3-line-height: 38px;
+  --stickerapp-com-semantic-heading-3-upper-font-family: "Noto Sans", Helvetica;
+  --stickerapp-com-semantic-heading-3-upper-font-size: 20px;
+  --stickerapp-com-semantic-heading-3-upper-font-style: normal;
+  --stickerapp-com-semantic-heading-3-upper-font-weight: 800;
+  --stickerapp-com-semantic-heading-3-upper-letter-spacing: 0px;
+  --stickerapp-com-semantic-heading-3-upper-line-height: 28px;
+  --stickerapp-com-semantic-heading-4-font-family: "Noto Sans", Helvetica;
+  --stickerapp-com-semantic-heading-4-font-size: 16px;
+  --stickerapp-com-semantic-heading-4-font-style: normal;
+  --stickerapp-com-semantic-heading-4-font-weight: 600;
+  --stickerapp-com-semantic-heading-4-letter-spacing: 0px;
+  --stickerapp-com-semantic-heading-4-line-height: 24px;
+  --stickerapp-com-semantic-input-font-family: "Noto Sans", Helvetica;
+  --stickerapp-com-semantic-input-font-size: 12px;
+  --stickerapp-com-semantic-input-font-style: normal;
+  --stickerapp-com-semantic-input-font-weight: 400;
+  --stickerapp-com-semantic-input-letter-spacing: 0px;
+  --stickerapp-com-semantic-input-line-height: normal;
+  --stickerapp-com-semantic-item-font-family: "Noto Sans", Helvetica;
+  --stickerapp-com-semantic-item-font-size: 16px;
+  --stickerapp-com-semantic-item-font-style: normal;
+  --stickerapp-com-semantic-item-font-weight: 400;
+  --stickerapp-com-semantic-item-letter-spacing: 0px;
+  --stickerapp-com-semantic-item-line-height: 24px;
+  --stickerapp-com-semantic-label-font-family: "Noto Sans", Helvetica;
+  --stickerapp-com-semantic-label-font-size: 16px;
+  --stickerapp-com-semantic-label-font-style: normal;
+  --stickerapp-com-semantic-label-font-weight: 800;
+  --stickerapp-com-semantic-label-letter-spacing: 0px;
+  --stickerapp-com-semantic-label-line-height: 24px;
+  --stickerapp-com-semantic-link-font-family: "Noto Sans", Helvetica;
+  --stickerapp-com-semantic-link-font-size: 32px;
+  --stickerapp-com-semantic-link-font-style: normal;
+  --stickerapp-com-semantic-link-font-weight: 900;
+  --stickerapp-com-semantic-link-letter-spacing: 0px;
+  --stickerapp-com-semantic-link-line-height: 38px;
+  --stickerapp-com-semantic-link-underline-font-family: "Noto Sans", Helvetica;
+  --stickerapp-com-semantic-link-underline-font-size: 16px;
+  --stickerapp-com-semantic-link-underline-font-style: normal;
+  --stickerapp-com-semantic-link-underline-font-weight: 400;
+  --stickerapp-com-semantic-link-underline-letter-spacing: 0px;
+  --stickerapp-com-semantic-link-underline-line-height: 24px;
+  --stickerapp-com-semantic-options-font-family: "Noto Sans", Helvetica;
+  --stickerapp-com-semantic-options-font-size: 16px;
+  --stickerapp-com-semantic-options-font-style: normal;
+  --stickerapp-com-semantic-options-font-weight: 400;
+  --stickerapp-com-semantic-options-letter-spacing: 0px;
+  --stickerapp-com-semantic-options-line-height: 24px;
+  --stickerapp-com-semantic-strong-font-family: "Noto Sans", Helvetica;
+  --stickerapp-com-semantic-strong-font-size: 16px;
+  --stickerapp-com-semantic-strong-font-style: normal;
+  --stickerapp-com-semantic-strong-font-weight: 700;
+  --stickerapp-com-semantic-strong-letter-spacing: 0px;
+  --stickerapp-com-semantic-strong-line-height: 16px;
+  --www-redbubble-com-inter-bold-font-family: "Inter", Helvetica;
+  --www-redbubble-com-inter-bold-font-size: 20px;
+  --www-redbubble-com-inter-bold-font-style: normal;
+  --www-redbubble-com-inter-bold-font-weight: 700;
+  --www-redbubble-com-inter-bold-letter-spacing: 0px;
+  --www-redbubble-com-inter-bold-line-height: 32px;
+  --www-redbubble-com-inter-regular-font-family: "Inter", Helvetica;
+  --www-redbubble-com-inter-regular-font-size: 15.25px;
+  --www-redbubble-com-inter-regular-font-style: normal;
+  --www-redbubble-com-inter-regular-font-weight: 400;
+  --www-redbubble-com-inter-regular-letter-spacing: 0px;
+  --www-redbubble-com-inter-regular-line-height: 20px;
+  --www-redbubble-com-roboto-bold-font-family: "Roboto", Helvetica;
+  --www-redbubble-com-roboto-bold-font-size: 14px;
+  --www-redbubble-com-roboto-bold-font-style: normal;
+  --www-redbubble-com-roboto-bold-font-weight: 700;
+  --www-redbubble-com-roboto-bold-letter-spacing: 0px;
+  --www-redbubble-com-roboto-bold-line-height: 24px;
+  --www-redbubble-com-roboto-regular-font-family: "Roboto", Helvetica;
+  --www-redbubble-com-roboto-regular-font-size: 15.125px;
+  --www-redbubble-com-roboto-regular-font-style: normal;
+  --www-redbubble-com-roboto-regular-font-weight: 400;
+  --www-redbubble-com-roboto-regular-letter-spacing: 0px;
+  --www-redbubble-com-roboto-regular-line-height: normal;
+  --www-redbubble-com-roboto-regular-underline-font-family: "Roboto", Helvetica;
+  --www-redbubble-com-roboto-regular-underline-font-size: 14px;
+  --www-redbubble-com-roboto-regular-underline-font-style: normal;
+  --www-redbubble-com-roboto-regular-underline-font-weight: 400;
+  --www-redbubble-com-roboto-regular-underline-letter-spacing: 0px;
+  --www-redbubble-com-roboto-regular-underline-line-height: 24px;
+  --www-redbubble-com-roboto-semibold-font-family: "Roboto", Helvetica;
+  --www-redbubble-com-roboto-semibold-font-size: 14px;
+  --www-redbubble-com-roboto-semibold-font-style: normal;
+  --www-redbubble-com-roboto-semibold-font-weight: 600;
+  --www-redbubble-com-roboto-semibold-letter-spacing: 0px;
+  --www-redbubble-com-roboto-semibold-line-height: 24px;
+  --www-redbubble-com-roboto-semibold-underline-font-family: "Roboto", Helvetica;
+  --www-redbubble-com-roboto-semibold-underline-font-size: 16px;
+  --www-redbubble-com-roboto-semibold-underline-font-style: normal;
+  --www-redbubble-com-roboto-semibold-underline-font-weight: 600;
+  --www-redbubble-com-roboto-semibold-underline-letter-spacing: 0px;
+  --www-redbubble-com-roboto-semibold-underline-line-height: 26px;
+  --www-redbubble-com-semantic-button-font-family: "Inter", Helvetica;
+  --www-redbubble-com-semantic-button-font-size: 16px;
+  --www-redbubble-com-semantic-button-font-style: normal;
+  --www-redbubble-com-semantic-button-font-weight: 700;
+  --www-redbubble-com-semantic-button-letter-spacing: 0px;
+  --www-redbubble-com-semantic-button-line-height: 30px;
+  --www-redbubble-com-semantic-del-font-family: "Roboto", Helvetica;
+  --www-redbubble-com-semantic-del-font-size: 14px;
+  --www-redbubble-com-semantic-del-font-style: normal;
+  --www-redbubble-com-semantic-del-font-weight: 400;
+  --www-redbubble-com-semantic-del-letter-spacing: 0px;
+  --www-redbubble-com-semantic-del-line-height: 24px;
+  --www-redbubble-com-semantic-del-strikethrough-font-family: "Roboto",
+    Helvetica;
+  --www-redbubble-com-semantic-del-strikethrough-font-size: 14px;
+  --www-redbubble-com-semantic-del-strikethrough-font-style: normal;
+  --www-redbubble-com-semantic-del-strikethrough-font-weight: 400;
+  --www-redbubble-com-semantic-del-strikethrough-letter-spacing: 0px;
+  --www-redbubble-com-semantic-del-strikethrough-line-height: 24px;
+  --www-redbubble-com-semantic-heading-1-font-family: "Roboto", Helvetica;
+  --www-redbubble-com-semantic-heading-1-font-size: 24px;
+  --www-redbubble-com-semantic-heading-1-font-style: normal;
+  --www-redbubble-com-semantic-heading-1-font-weight: 600;
+  --www-redbubble-com-semantic-heading-1-letter-spacing: 0px;
+  --www-redbubble-com-semantic-heading-1-line-height: 32px;
+  --www-redbubble-com-semantic-heading-2-font-family: "Roboto", Helvetica;
+  --www-redbubble-com-semantic-heading-2-font-size: 20px;
+  --www-redbubble-com-semantic-heading-2-font-style: normal;
+  --www-redbubble-com-semantic-heading-2-font-weight: 600;
+  --www-redbubble-com-semantic-heading-2-letter-spacing: 0px;
+  --www-redbubble-com-semantic-heading-2-line-height: 30px;
+  --www-redbubble-com-semantic-heading-3-font-family: "Roboto", Helvetica;
+  --www-redbubble-com-semantic-heading-3-font-size: 16px;
+  --www-redbubble-com-semantic-heading-3-font-style: normal;
+  --www-redbubble-com-semantic-heading-3-font-weight: 600;
+  --www-redbubble-com-semantic-heading-3-letter-spacing: 0px;
+  --www-redbubble-com-semantic-heading-3-line-height: 26px;
+  --www-redbubble-com-semantic-heading-5-font-family: "Roboto", Helvetica;
+  --www-redbubble-com-semantic-heading-5-font-size: 16px;
+  --www-redbubble-com-semantic-heading-5-font-style: normal;
+  --www-redbubble-com-semantic-heading-5-font-weight: 600;
+  --www-redbubble-com-semantic-heading-5-letter-spacing: 0px;
+  --www-redbubble-com-semantic-heading-5-line-height: 26px;
+  --www-redbubble-com-semantic-heading-6-font-family: "Roboto", Helvetica;
+  --www-redbubble-com-semantic-heading-6-font-size: 16px;
+  --www-redbubble-com-semantic-heading-6-font-style: normal;
+  --www-redbubble-com-semantic-heading-6-font-weight: 600;
+  --www-redbubble-com-semantic-heading-6-letter-spacing: 0px;
+  --www-redbubble-com-semantic-heading-6-line-height: 26px;
+  --www-redbubble-com-semantic-item-font-family: "Roboto", Helvetica;
+  --www-redbubble-com-semantic-item-font-size: 12px;
+  --www-redbubble-com-semantic-item-font-style: normal;
+  --www-redbubble-com-semantic-item-font-weight: 400;
+  --www-redbubble-com-semantic-item-letter-spacing: 0px;
+  --www-redbubble-com-semantic-item-line-height: 16px;
+  --www-redbubble-com-semantic-label-font-family: "Roboto", Helvetica;
+  --www-redbubble-com-semantic-label-font-size: 16px;
+  --www-redbubble-com-semantic-label-font-style: normal;
+  --www-redbubble-com-semantic-label-font-weight: 600;
+  --www-redbubble-com-semantic-label-letter-spacing: 0px;
+  --www-redbubble-com-semantic-label-line-height: 26px;
+  --www-redbubble-com-semantic-link-font-family: "Roboto", Helvetica;
+  --www-redbubble-com-semantic-link-font-size: 14px;
+  --www-redbubble-com-semantic-link-font-style: normal;
+  --www-redbubble-com-semantic-link-font-weight: 400;
+  --www-redbubble-com-semantic-link-letter-spacing: 0px;
+  --www-redbubble-com-semantic-link-line-height: 21px;
+  --www-redbubble-com-semantic-link-underline-font-family: "Roboto", Helvetica;
+  --www-redbubble-com-semantic-link-underline-font-size: 14px;
+  --www-redbubble-com-semantic-link-underline-font-style: normal;
+  --www-redbubble-com-semantic-link-underline-font-weight: 600;
+  --www-redbubble-com-semantic-link-underline-letter-spacing: 0px;
+  --www-redbubble-com-semantic-link-underline-line-height: 21px;
+  --www-redbubble-com-semantic-options-font-family: "Helvetica Neue", Helvetica;
+  --www-redbubble-com-semantic-options-font-size: 16px;
+  --www-redbubble-com-semantic-options-font-style: normal;
+  --www-redbubble-com-semantic-options-font-weight: 400;
+  --www-redbubble-com-semantic-options-letter-spacing: 0px;
+  --www-redbubble-com-semantic-options-line-height: 42.400001525878906px;
+  --www-redbubble-com-semantic-strong-font-family: "Roboto", Helvetica;
+  --www-redbubble-com-semantic-strong-font-size: 16px;
+  --www-redbubble-com-semantic-strong-font-style: normal;
+  --www-redbubble-com-semantic-strong-font-weight: 600;
+  --www-redbubble-com-semantic-strong-letter-spacing: 0px;
+  --www-redbubble-com-semantic-strong-line-height: 26px;
+  --www-vinylstatus-com-hiragino-sans-w0-font-family: "Hiragino Sans", Helvetica;
+  --www-vinylstatus-com-hiragino-sans-w0-font-size: 20px;
+  --www-vinylstatus-com-hiragino-sans-w0-font-style: normal;
+  --www-vinylstatus-com-hiragino-sans-w0-font-weight: 400;
+  --www-vinylstatus-com-hiragino-sans-w0-letter-spacing: -3px;
+  --www-vinylstatus-com-hiragino-sans-w0-line-height: 28px;
+  --www-vinylstatus-com-inter-bold-font-family: "Inter", Helvetica;
+  --www-vinylstatus-com-inter-bold-font-size: 40px;
+  --www-vinylstatus-com-inter-bold-font-style: normal;
+  --www-vinylstatus-com-inter-bold-font-weight: 700;
+  --www-vinylstatus-com-inter-bold-letter-spacing: 0px;
+  --www-vinylstatus-com-inter-bold-line-height: 56px;
+  --www-vinylstatus-com-inter-medium-font-family: "Inter", Helvetica;
+  --www-vinylstatus-com-inter-medium-font-size: 9.5px;
+  --www-vinylstatus-com-inter-medium-font-style: normal;
+  --www-vinylstatus-com-inter-medium-font-weight: 500;
+  --www-vinylstatus-com-inter-medium-letter-spacing: 0px;
+  --www-vinylstatus-com-inter-medium-line-height: normal;
+  --www-vinylstatus-com-inter-regular-font-family: "Inter", Helvetica;
+  --www-vinylstatus-com-inter-regular-font-size: 13.015625px;
+  --www-vinylstatus-com-inter-regular-font-style: normal;
+  --www-vinylstatus-com-inter-regular-font-weight: 400;
+  --www-vinylstatus-com-inter-regular-letter-spacing: 0px;
+  --www-vinylstatus-com-inter-regular-line-height: 20px;
+  --www-vinylstatus-com-lato-black-font-family: "Lato", Helvetica;
+  --www-vinylstatus-com-lato-black-font-size: 16px;
+  --www-vinylstatus-com-lato-black-font-style: normal;
+  --www-vinylstatus-com-lato-black-font-weight: 900;
+  --www-vinylstatus-com-lato-black-letter-spacing: 0px;
+  --www-vinylstatus-com-lato-black-line-height: 24px;
+  --www-vinylstatus-com-lato-black-upper-font-family: "Lato", Helvetica;
+  --www-vinylstatus-com-lato-black-upper-font-size: 16px;
+  --www-vinylstatus-com-lato-black-upper-font-style: normal;
+  --www-vinylstatus-com-lato-black-upper-font-weight: 900;
+  --www-vinylstatus-com-lato-black-upper-letter-spacing: 0px;
+  --www-vinylstatus-com-lato-black-upper-line-height: 24px;
+  --www-vinylstatus-com-lato-bold-font-family: "Lato", Helvetica;
+  --www-vinylstatus-com-lato-bold-font-size: 18px;
+  --www-vinylstatus-com-lato-bold-font-style: normal;
+  --www-vinylstatus-com-lato-bold-font-weight: 700;
+  --www-vinylstatus-com-lato-bold-letter-spacing: 0px;
+  --www-vinylstatus-com-lato-bold-line-height: 28px;
+  --www-vinylstatus-com-lucida-grande-regular-font-family: "Lucida Grande",
+    Helvetica;
+  --www-vinylstatus-com-lucida-grande-regular-font-size: 20px;
+  --www-vinylstatus-com-lucida-grande-regular-font-style: normal;
+  --www-vinylstatus-com-lucida-grande-regular-font-weight: 400;
+  --www-vinylstatus-com-lucida-grande-regular-letter-spacing: 0px;
+  --www-vinylstatus-com-lucida-grande-regular-line-height: 28px;
+  --www-vinylstatus-com-open-sans-bold-font-family: "Open Sans", Helvetica;
+  --www-vinylstatus-com-open-sans-bold-font-size: 14px;
+  --www-vinylstatus-com-open-sans-bold-font-style: normal;
+  --www-vinylstatus-com-open-sans-bold-font-weight: 700;
+  --www-vinylstatus-com-open-sans-bold-letter-spacing: 0px;
+  --www-vinylstatus-com-open-sans-bold-line-height: 17px;
+  --www-vinylstatus-com-open-sans-extrabold-font-family: "Open Sans", Helvetica;
+  --www-vinylstatus-com-open-sans-extrabold-font-size: 14px;
+  --www-vinylstatus-com-open-sans-extrabold-font-style: normal;
+  --www-vinylstatus-com-open-sans-extrabold-font-weight: 800;
+  --www-vinylstatus-com-open-sans-extrabold-letter-spacing: 0px;
+  --www-vinylstatus-com-open-sans-extrabold-line-height: 17px;
+  --www-vinylstatus-com-open-sans-extrabold-upper-font-family: "Open Sans",
+    Helvetica;
+  --www-vinylstatus-com-open-sans-extrabold-upper-font-size: 14.875px;
+  --www-vinylstatus-com-open-sans-extrabold-upper-font-style: normal;
+  --www-vinylstatus-com-open-sans-extrabold-upper-font-weight: 800;
+  --www-vinylstatus-com-open-sans-extrabold-upper-letter-spacing: 0px;
+  --www-vinylstatus-com-open-sans-extrabold-upper-line-height: 17px;
+  --www-vinylstatus-com-open-sans-regular-font-family: "Open Sans", Helvetica;
+  --www-vinylstatus-com-open-sans-regular-font-size: 15.875px;
+  --www-vinylstatus-com-open-sans-regular-font-style: normal;
+  --www-vinylstatus-com-open-sans-regular-font-weight: 400;
+  --www-vinylstatus-com-open-sans-regular-letter-spacing: 0px;
+  --www-vinylstatus-com-open-sans-regular-line-height: 17px;
+  --www-vinylstatus-com-open-sans-regular-title-font-family: "Open Sans",
+    Helvetica;
+  --www-vinylstatus-com-open-sans-regular-title-font-size: 13px;
+  --www-vinylstatus-com-open-sans-regular-title-font-style: normal;
+  --www-vinylstatus-com-open-sans-regular-title-font-weight: 400;
+  --www-vinylstatus-com-open-sans-regular-title-letter-spacing: 0px;
+  --www-vinylstatus-com-open-sans-regular-title-line-height: 17px;
+  --www-vinylstatus-com-roboto-bold-font-family: "Roboto", Helvetica;
+  --www-vinylstatus-com-roboto-bold-font-size: 14px;
+  --www-vinylstatus-com-roboto-bold-font-style: normal;
+  --www-vinylstatus-com-roboto-bold-font-weight: 700;
+  --www-vinylstatus-com-roboto-bold-letter-spacing: 0px;
+  --www-vinylstatus-com-roboto-bold-line-height: 17.5px;
+  --www-vinylstatus-com-roboto-medium-font-family: "Roboto", Helvetica;
+  --www-vinylstatus-com-roboto-medium-font-size: 10px;
+  --www-vinylstatus-com-roboto-medium-font-style: normal;
+  --www-vinylstatus-com-roboto-medium-font-weight: 500;
+  --www-vinylstatus-com-roboto-medium-letter-spacing: 0px;
+  --www-vinylstatus-com-roboto-medium-line-height: 15px;
+  --www-vinylstatus-com-roboto-regular-font-family: "Roboto", Helvetica;
+  --www-vinylstatus-com-roboto-regular-font-size: 15px;
+  --www-vinylstatus-com-roboto-regular-font-style: normal;
+  --www-vinylstatus-com-roboto-regular-font-weight: 400;
+  --www-vinylstatus-com-roboto-regular-letter-spacing: 0px;
+  --www-vinylstatus-com-roboto-regular-line-height: 20px;
+  --www-vinylstatus-com-semantic-button-font-family: "Inter", Helvetica;
+  --www-vinylstatus-com-semantic-button-font-size: 20px;
+  --www-vinylstatus-com-semantic-button-font-style: normal;
+  --www-vinylstatus-com-semantic-button-font-weight: 700;
+  --www-vinylstatus-com-semantic-button-letter-spacing: 0px;
+  --www-vinylstatus-com-semantic-button-line-height: 28px;
+  --www-vinylstatus-com-semantic-button-title-font-family: "Inter", Helvetica;
+  --www-vinylstatus-com-semantic-button-title-font-size: 24px;
+  --www-vinylstatus-com-semantic-button-title-font-style: normal;
+  --www-vinylstatus-com-semantic-button-title-font-weight: 700;
+  --www-vinylstatus-com-semantic-button-title-letter-spacing: 0px;
+  --www-vinylstatus-com-semantic-button-title-line-height: 32px;
+  --www-vinylstatus-com-semantic-button-upper-font-family: "Lato", Helvetica;
+  --www-vinylstatus-com-semantic-button-upper-font-size: 16px;
+  --www-vinylstatus-com-semantic-button-upper-font-style: normal;
+  --www-vinylstatus-com-semantic-button-upper-font-weight: 900;
+  --www-vinylstatus-com-semantic-button-upper-letter-spacing: 0px;
+  --www-vinylstatus-com-semantic-button-upper-line-height: 24px;
+  --www-vinylstatus-com-semantic-heading-1-font-family: "Inter", Helvetica;
+  --www-vinylstatus-com-semantic-heading-1-font-size: 72px;
+  --www-vinylstatus-com-semantic-heading-1-font-style: normal;
+  --www-vinylstatus-com-semantic-heading-1-font-weight: 700;
+  --www-vinylstatus-com-semantic-heading-1-letter-spacing: -1.7999999523162842px;
+  --www-vinylstatus-com-semantic-heading-1-line-height: 72px;
+  --www-vinylstatus-com-semantic-heading-1-upper-font-family: "Inter", Helvetica;
+  --www-vinylstatus-com-semantic-heading-1-upper-font-size: 36px;
+  --www-vinylstatus-com-semantic-heading-1-upper-font-style: normal;
+  --www-vinylstatus-com-semantic-heading-1-upper-font-weight: 700;
+  --www-vinylstatus-com-semantic-heading-1-upper-letter-spacing: 0px;
+  --www-vinylstatus-com-semantic-heading-1-upper-line-height: 45px;
+  --www-vinylstatus-com-semantic-heading-2-font-family: "Inter", Helvetica;
+  --www-vinylstatus-com-semantic-heading-2-font-size: 42px;
+  --www-vinylstatus-com-semantic-heading-2-font-style: italic;
+  --www-vinylstatus-com-semantic-heading-2-font-weight: 700;
+  --www-vinylstatus-com-semantic-heading-2-letter-spacing: 0px;
+  --www-vinylstatus-com-semantic-heading-2-line-height: 50px;
+  --www-vinylstatus-com-semantic-heading-3-font-family: "Inter", Helvetica;
+  --www-vinylstatus-com-semantic-heading-3-font-size: 40px;
+  --www-vinylstatus-com-semantic-heading-3-font-style: normal;
+  --www-vinylstatus-com-semantic-heading-3-font-weight: 700;
+  --www-vinylstatus-com-semantic-heading-3-letter-spacing: 0px;
+  --www-vinylstatus-com-semantic-heading-3-line-height: 60px;
+  --www-vinylstatus-com-semantic-heading-3-title-font-family: "Roboto",
+    Helvetica;
+  --www-vinylstatus-com-semantic-heading-3-title-font-size: 20px;
+  --www-vinylstatus-com-semantic-heading-3-title-font-style: normal;
+  --www-vinylstatus-com-semantic-heading-3-title-font-weight: 500;
+  --www-vinylstatus-com-semantic-heading-3-title-letter-spacing: 0px;
+  --www-vinylstatus-com-semantic-heading-3-title-line-height: 28px;
+  --www-vinylstatus-com-semantic-heading-4-font-family: "Inter", Helvetica;
+  --www-vinylstatus-com-semantic-heading-4-font-size: 28px;
+  --www-vinylstatus-com-semantic-heading-4-font-style: normal;
+  --www-vinylstatus-com-semantic-heading-4-font-weight: 700;
+  --www-vinylstatus-com-semantic-heading-4-letter-spacing: 0px;
+  --www-vinylstatus-com-semantic-heading-4-line-height: 42px;
+  --www-vinylstatus-com-semantic-heading-5-font-family: "Roboto", Helvetica;
+  --www-vinylstatus-com-semantic-heading-5-font-size: 16px;
+  --www-vinylstatus-com-semantic-heading-5-font-style: normal;
+  --www-vinylstatus-com-semantic-heading-5-font-weight: 400;
+  --www-vinylstatus-com-semantic-heading-5-letter-spacing: 0px;
+  --www-vinylstatus-com-semantic-heading-5-line-height: 24px;
+  --www-vinylstatus-com-semantic-heading-5-title-font-family: "Lato", Helvetica;
+  --www-vinylstatus-com-semantic-heading-5-title-font-size: 32px;
+  --www-vinylstatus-com-semantic-heading-5-title-font-style: normal;
+  --www-vinylstatus-com-semantic-heading-5-title-font-weight: 900;
+  --www-vinylstatus-com-semantic-heading-5-title-letter-spacing: 0px;
+  --www-vinylstatus-com-semantic-heading-5-title-line-height: 48px;
+  --www-vinylstatus-com-semantic-heading-6-font-family: "Inter", Helvetica;
+  --www-vinylstatus-com-semantic-heading-6-font-size: 18px;
+  --www-vinylstatus-com-semantic-heading-6-font-style: normal;
+  --www-vinylstatus-com-semantic-heading-6-font-weight: 700;
+  --www-vinylstatus-com-semantic-heading-6-letter-spacing: 0px;
+  --www-vinylstatus-com-semantic-heading-6-line-height: 28px;
+  --www-vinylstatus-com-semantic-input-font-family: "Roboto", Helvetica;
+  --www-vinylstatus-com-semantic-input-font-size: 14px;
+  --www-vinylstatus-com-semantic-input-font-style: normal;
+  --www-vinylstatus-com-semantic-input-font-weight: 400;
+  --www-vinylstatus-com-semantic-input-letter-spacing: 0px;
+  --www-vinylstatus-com-semantic-input-line-height: normal;
+  --www-vinylstatus-com-semantic-item-font-family: "Roboto", Helvetica;
+  --www-vinylstatus-com-semantic-item-font-size: 18px;
+  --www-vinylstatus-com-semantic-item-font-style: normal;
+  --www-vinylstatus-com-semantic-item-font-weight: 400;
+  --www-vinylstatus-com-semantic-item-letter-spacing: 0px;
+  --www-vinylstatus-com-semantic-item-line-height: 27px;
+  --www-vinylstatus-com-semantic-label-font-family: "Roboto", Helvetica;
+  --www-vinylstatus-com-semantic-label-font-size: 16px;
+  --www-vinylstatus-com-semantic-label-font-style: normal;
+  --www-vinylstatus-com-semantic-label-font-weight: 400;
+  --www-vinylstatus-com-semantic-label-letter-spacing: 0px;
+  --www-vinylstatus-com-semantic-label-line-height: 24px;
+  --www-vinylstatus-com-semantic-label-strikethrough-font-family: "Roboto",
+    Helvetica;
+  --www-vinylstatus-com-semantic-label-strikethrough-font-size: 16px;
+  --www-vinylstatus-com-semantic-label-strikethrough-font-style: normal;
+  --www-vinylstatus-com-semantic-label-strikethrough-font-weight: 400;
+  --www-vinylstatus-com-semantic-label-strikethrough-letter-spacing: 0px;
+  --www-vinylstatus-com-semantic-label-strikethrough-line-height: 24px;
+  --www-vinylstatus-com-semantic-link-font-family: "Lato", Helvetica;
+  --www-vinylstatus-com-semantic-link-font-size: 13px;
+  --www-vinylstatus-com-semantic-link-font-style: normal;
+  --www-vinylstatus-com-semantic-link-font-weight: 400;
+  --www-vinylstatus-com-semantic-link-letter-spacing: 0px;
+  --www-vinylstatus-com-semantic-link-line-height: 17px;
+  --www-vinylstatus-com-semantic-link-underline-font-family: "Inter", Helvetica;
+  --www-vinylstatus-com-semantic-link-underline-font-size: 9.5px;
+  --www-vinylstatus-com-semantic-link-underline-font-style: normal;
+  --www-vinylstatus-com-semantic-link-underline-font-weight: 500;
+  --www-vinylstatus-com-semantic-link-underline-letter-spacing: 0px;
+  --www-vinylstatus-com-semantic-link-underline-line-height: normal;
+  --www-vinylstatus-com-semantic-link-upper-font-family: "Roboto", Helvetica;
+  --www-vinylstatus-com-semantic-link-upper-font-size: 14px;
+  --www-vinylstatus-com-semantic-link-upper-font-style: normal;
+  --www-vinylstatus-com-semantic-link-upper-font-weight: 400;
+  --www-vinylstatus-com-semantic-link-upper-letter-spacing: 0px;
+  --www-vinylstatus-com-semantic-link-upper-line-height: 20px;
+  --www-vinylstatus-com-semantic-small-font-family: "Roboto", Helvetica;
+  --www-vinylstatus-com-semantic-small-font-size: 12.800000190734863px;
+  --www-vinylstatus-com-semantic-small-font-style: normal;
+  --www-vinylstatus-com-semantic-small-font-weight: 400;
+  --www-vinylstatus-com-semantic-small-letter-spacing: 0px;
+  --www-vinylstatus-com-semantic-small-line-height: 19.200000762939453px;
+  --www-vinylstatus-com-semantic-video-font-family: "Roboto", Helvetica;
+  --www-vinylstatus-com-semantic-video-font-size: 14px;
+  --www-vinylstatus-com-semantic-video-font-style: normal;
+  --www-vinylstatus-com-semantic-video-font-weight: 400;
+  --www-vinylstatus-com-semantic-video-letter-spacing: 0px;
+  --www-vinylstatus-com-semantic-video-line-height: 48px;
+  --www-vinylstatus-com-trebuchet-MS-bold-font-family: "Trebuchet MS", Helvetica;
+  --www-vinylstatus-com-trebuchet-MS-bold-font-size: 16px;
+  --www-vinylstatus-com-trebuchet-MS-bold-font-style: normal;
+  --www-vinylstatus-com-trebuchet-MS-bold-font-weight: 700;
+  --www-vinylstatus-com-trebuchet-MS-bold-letter-spacing: 0px;
+  --www-vinylstatus-com-trebuchet-MS-bold-line-height: 22.399999618530273px;
+  --wwwredbubblecomkoromiko: rgba(255, 184, 108, 1);
+}
+
+:root {
+  --animate-spin: spin 1s linear infinite;
+}
+
+.animate-fade-in {
+  animation: fade-in 1s var(--animation-delay, 0s) ease forwards;
+}
+
+.animate-fade-up {
+  animation: fade-up 1s var(--animation-delay, 0s) ease forwards;
+}
+
+.animate-marquee {
+  animation: marquee var(--duration) infinite linear;
+}
+
+.animate-marquee-vertical {
+  animation: marquee-vertical var(--duration) linear infinite;
+}
+
+.animate-shimmer {
+  animation: shimmer 8s infinite;
+}
+
+.animate-spin {
+  animation: var(--animate-spin);
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(1turn);
+  }
+}
+
+@keyframes image-glow {
+  0% {
+    opacity: 0;
+    animation-timing-function: cubic-bezier(0.74, 0.25, 0.76, 1);
+  }
+
+  10% {
+    opacity: 0.7;
+    animation-timing-function: cubic-bezier(0.12, 0.01, 0.08, 0.99);
+  }
+
+  to {
+    opacity: 0.4;
+  }
+}
+
+@keyframes fade-in {
+  0% {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes fade-up {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes shimmer {
+  0%,
+  90%,
+  to {
+    background-position: calc(-100% - var(--shimmer-width)) 0;
+  }
+
+  30%,
+  60% {
+    background-position: calc(100% + var(--shimmer-width)) 0;
+  }
+}
+
+@keyframes marquee {
+  0% {
+    transform: translate(0);
+  }
+
+  to {
+    transform: translateX(calc(-100% - var(--gap)));
+  }
+}
+
+@keyframes marquee-vertical {
+  0% {
+    transform: translateY(0);
+  }
+
+  to {
+    transform: translateY(calc(-100% - var(--gap)));
+  }
+}
